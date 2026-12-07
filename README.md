@@ -42,7 +42,7 @@ Open to collaboration on embedded systems, VLSI design, educational technology a
 <!-- CARDS:START -->
 <p align="center">
 <a href="https://github.com/jeyaprakashk?tab=repositories"><img src="assets/projects-029a11c3.svg" width="412" alt="Recent projects: capstone-automation, capstone-project-system, fa-mentoring, cotas, magazines"></a>
-<a href="https://github.com/jeyaprakashk"><img src="assets/stats-23cdff78.svg" width="412" alt="GitHub activity"></a>
+<a href="https://github.com/jeyaprakashk"><img src="assets/stats-9f2e499b.svg" width="412" alt="GitHub activity"></a>
 </p>
 
 <p align="center"><sub><a href="https://github.com/ece-kalasalingam/capstone-automation">capstone-automation</a> · <a href="https://github.com/jeyaprakashk/capstone-project-system">capstone-project-system</a> · <a href="https://github.com/ece-kalasalingam/fa-mentoring">fa-mentoring</a> · <a href="https://github.com/ece-kalasalingam/cotas">cotas</a> · <a href="https://github.com/ece-kalasalingam/magazines">magazines</a></sub></p>
